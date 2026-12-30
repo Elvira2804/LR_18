@@ -1,5 +1,6 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
+#include <locale.h>
 #include <string.h>
 #include <math.h>
 #include <time.h>
@@ -46,6 +47,7 @@ int find_longest_flight(Flight list[], int count);
 
 
 int main() {
+    setlocale(LC_CTYPE, "ru_RU.UTF-8");
     /* Переменные для Задания 1 */
     Point a, b, mid;
     float d;
